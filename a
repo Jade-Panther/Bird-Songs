@@ -1,0 +1,19 @@
+IDEAS
+Users upload bird songs
+Display spectogram in zoomable/adjustable map
+  - Adjust speed
+  - Adjust pitch
+  - Adjust amplitude
+  - Compare feature
+  - Loop feature
+Reduce noise feature
+Classify bird songs (CA model)
+  - Give confidence score
+  - Give species info
+  - Show similar species
+See observations of the species in a small map
+  - Slider to show time of day/year?
+Game mode
+  - Common species in area
+  - Spectogram mode or just audio
+  - Multiple choice
